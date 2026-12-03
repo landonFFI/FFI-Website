@@ -31,7 +31,7 @@ cta:
 related:
   - alabama-crypto-kiosk-law-store-owners
   - how-much-does-a-business-make-from-an-atm
-  - alabama-credit-card-surcharge-law
+  - car-wash-atm
 faq:
   - q: "Is an ATM worth it for a gas station?"
     a: "For most stations with steady traffic and cash-paying customers, yes. It brings customers inside, keeps cash customers from leaving, and earns a share of every surcharge. With free placement, it costs nothing."
