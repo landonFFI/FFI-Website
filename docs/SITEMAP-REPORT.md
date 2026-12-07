@@ -1,6 +1,6 @@
 # Sitemap & crawl report
 
-Generated 2026-11-30T23:23:30.178Z
+Generated 2026-12-07T23:49:13.009Z
 
 **In the sitemap:** 73 pages (pages: 24, atms: 14, blog: 35)
 **Left out on purpose:** 4  |  **Broken internal links:** 0  |  **Orphan pages:** 0
