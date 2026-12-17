@@ -31,7 +31,7 @@ cta:
 related:
   - how-much-does-a-business-make-from-an-atm
   - does-my-bar-need-an-atm
-  - how-free-atm-placement-works
+  - cash-back-vs-atm-for-store
 faq:
   - q: "Do people still use cash in 2026?"
     a: "Yes. The Federal Reserve's 2026 study found more than 90% of consumers have no plans to stop using cash and more than three out of four still carry it. Cash has been the third most-used payment method for six years running."
